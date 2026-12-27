@@ -3,7 +3,7 @@
 <extension>
     <name>PLUGIN_PLAYMTS</name>
     <module>Plugins::PlayMTS::Plugin</module>
-    <version>1.0</version>
+    <version>27.0.1</version>
     <description>PLUGIN_PLAYMTS_DESC</description>
     <creator>nicos</creator>
     <defaultState>enabled</defaultState>

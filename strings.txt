@@ -4,7 +4,7 @@ PLUGIN_PLAYMTS
 	EN	Play MTS
 
 PLUGIN_PLAYMTS_DESC
-	EN	Play the audio of MPEG transport stream files, with tags read by ffprobe like PlayAVI, the Discogs release id as album id and scanner-safe registration
+	EN	Add support for MPEG transport stream (MTS) files
 
 MTS
 	EN	MPEG transport stream (.ts, .m2ts, .mts)
